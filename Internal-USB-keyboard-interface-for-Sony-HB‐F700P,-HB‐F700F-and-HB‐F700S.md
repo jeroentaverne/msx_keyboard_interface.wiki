@@ -68,6 +68,6 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="150"/>
 
-## Connect USB connector cable to interface
+## Connect USB connector cable and optional reset cable to interface
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/usb_cable.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_cables.jpg" height="150"/>
