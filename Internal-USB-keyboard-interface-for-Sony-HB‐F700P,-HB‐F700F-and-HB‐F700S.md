@@ -56,7 +56,7 @@ This page gives instructions how to build the internal interface into the machin
 
 - Pull the metal of the sides out a bit, so the front bracket can be removed
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_frame.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/frame_remove.jpg" height="150"/>
 
 ## Optional: Solder reset supplied wire
 
