@@ -94,6 +94,8 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Mount interface in 13 pin white connector
 
+The interface has a 13 pin black connector which needs to be inserted into the 13 pin white connector. Make sure to insert it the correct way as shown of the photo.
+
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
