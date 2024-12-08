@@ -12,11 +12,11 @@ This page gives instructions how to build the interface into the machine.
 - Remove 4 screws on the sides of the case
 - Gently pull the cover to the back and pull it up
 
-# Remove floppy drive
+## Remove floppy drive
 
 - Pull out the 4 pin power and 34 pin data cable
 
-# Remove front panel
+## Remove front panel
 
 Remove the screws as seen on the pictures below:
 
