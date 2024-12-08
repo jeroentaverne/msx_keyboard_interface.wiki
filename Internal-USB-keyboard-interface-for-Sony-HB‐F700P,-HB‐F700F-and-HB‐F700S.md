@@ -14,10 +14,6 @@ This page gives instructions how to build the internal interface into the machin
 
 - Pull out the 4 pin power and 34 pin data cable
 
-## Remove LED cable
-
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/led_cable.jpg" height="150"/>
-
 ## Remove internal keyboard cable
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
@@ -36,6 +32,10 @@ This page gives instructions how to build the internal interface into the machin
 - Connect USB keyboard and test
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
+
+## Remove LED cable
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/led_cable.jpg" height="150"/>
 
 ## Remove front panel
 
