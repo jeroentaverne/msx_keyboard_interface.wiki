@@ -1,1 +1,1 @@
-Welcome to the msx_keyboard_interface wiki!
+https://github.com/jeroentaverne/msx_keyboard_interface/wiki/Internal-USB-keyboard-interface-for-Sony-HB%E2%80%90F700P,-HB%E2%80%90F700F-and-HB%E2%80%90F700S
