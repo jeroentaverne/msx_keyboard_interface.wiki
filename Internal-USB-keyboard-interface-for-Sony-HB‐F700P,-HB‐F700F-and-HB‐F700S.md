@@ -13,6 +13,8 @@ This page gives instructions how to build the internal interface into the machin
 ## Remove floppy drive
 
 - Pull out the 4 pin power and 34 pin data cable
+- Remove two screws of the floppy drive bracket
+- Remove drive bracket including drive
 
 ## Remove internal keyboard cable
 
