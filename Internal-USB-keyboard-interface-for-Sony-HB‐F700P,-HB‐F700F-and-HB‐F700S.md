@@ -70,4 +70,4 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Connect USB connector cable and optional reset cable to interface
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_cables.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="150"/>
