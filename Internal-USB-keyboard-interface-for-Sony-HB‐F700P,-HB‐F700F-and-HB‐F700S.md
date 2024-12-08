@@ -24,7 +24,7 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Remove front panel
 
-Remove the screws as seen on the pictures below:
+- Remove the screws as seen on the pictures below:
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
@@ -35,13 +35,22 @@ Gently remove the front panel now
 ## Remove cartridge trays
 
 - Remove 4 black screws from the cartridge trays
+- Pull the plastic cartridge trays out and give them a good clean
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
 
 ## Remove metal front bracket
 
-Remove the screws as seen on the pictures below:
+- Remove the screws as seen on the pictures below:
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw1.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw2.jpg" height="150"/>
+
+- Pull the metal of the sides out a bit, so the front bracket can be removed
+
+## Remove DIN connector
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_din.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/din_removed.jpg" height="150"/>
+
 
