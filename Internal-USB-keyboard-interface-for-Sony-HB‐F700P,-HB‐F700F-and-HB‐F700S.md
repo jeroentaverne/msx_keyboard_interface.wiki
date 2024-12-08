@@ -19,15 +19,16 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Remove internal keyboard cable
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
-
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 
 ## Remove front panel
 
 Remove the screws as seen on the pictures below:
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
 
 Gently remove the front panel now
 
