@@ -95,6 +95,7 @@ This page gives instructions how to build the internal interface into the machin
 ## Mount interface in 13 pin white connector
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
+
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
 
 ## Testing!
