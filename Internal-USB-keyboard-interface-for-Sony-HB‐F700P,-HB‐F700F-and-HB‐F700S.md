@@ -32,6 +32,12 @@ Remove the screws as seen on the pictures below:
 
 Gently remove the front panel now
 
+## Remove cartridge guides
+
+- Remove 4 black screws from the cartridge guides
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cartridge_guides.jpg" height="150"/>
+
 ## Remove metal front bracket
 
 Remove the screws as seen on the pictures below:
