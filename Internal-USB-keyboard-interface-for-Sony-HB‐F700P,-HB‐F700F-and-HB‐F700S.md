@@ -21,20 +21,9 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 
-## Firsty quick test
+## First quick test
 
-- Connect USB connector cable
-
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="150"/>
-
-- Mount interface in 13 pin white connector
-
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
-
-- Connect USB keyboard and test
-
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
+- For a quick test jump to "Connect USB connector cable and optional reset cable to interface"
 
 ## Remove LED cable
 
