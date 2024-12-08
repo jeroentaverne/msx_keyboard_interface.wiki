@@ -8,6 +8,7 @@ This page gives instructions how to build the internal interface into the machin
 
 - Remove 4 screws on the sides of the case
 - Gently pull the cover to the back and pull it up
+- Give it a good clean with soap and water
 
 ## Remove floppy drive
 
@@ -24,18 +25,18 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Remove front panel
 
-- Remove the screws as seen on the pictures below:
+- Remove the screws as seen on the pictures below
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
 
-Gently remove the front panel now
+- Gently remove the front panel and give it a good clean with plenty of soap and water
 
 ## Remove cartridge trays
 
 - Remove 4 black screws from the cartridge trays
-- Pull the plastic cartridge trays out and give them a good clean
+- Pull the plastic cartridge trays out and give them a good clean with plenty of soap and water
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
 
