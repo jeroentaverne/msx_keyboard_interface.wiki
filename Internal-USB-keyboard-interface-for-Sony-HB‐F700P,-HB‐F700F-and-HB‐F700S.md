@@ -25,6 +25,8 @@ This page gives instructions how to build the internal interface into the machin
 
 - For a quick test jump to "Connect USB connector cable and optional reset cable to interface"
 
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg" height="150"/>
+
 ## Remove LED cable
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/led_cable.jpg" height="150"/>
@@ -53,6 +55,8 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw2.jpg" height="150"/>
 
 - Pull the metal of the sides out a bit, so the front bracket can be removed
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_frame.jpg" height="150"/>
 
 ## Optional: Solder reset supplied wire
 
