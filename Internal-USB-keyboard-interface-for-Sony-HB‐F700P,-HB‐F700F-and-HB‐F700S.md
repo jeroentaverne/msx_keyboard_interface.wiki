@@ -6,6 +6,12 @@ I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F an
 
 This page gives instructions how to build the internal interface into the machine.
 
+## Notes before disassembly
+
+- Remove all cables
+- Remember the position and length of the removed screws
+- Put leftover parts in a plastic bag inside the case, so the machine can be made original again if needed
+
 ## Remove cover
 
 - Remove 4 screws on the sides of the case
@@ -40,9 +46,9 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
 
-## Remove two cartridge trays
+## Remove 2 cartridge trays
 
-- Remove 4 black screws from the two cartridge trays and keep them apart from the other screws as they are longer!
+- Remove 4 black screws from the 2cartridge trays and keep them apart from the other screws as they are longer!
 - Pull the plastic cartridge trays out and give them a good clean with plenty of soap and water
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
@@ -77,7 +83,7 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="150"/>
 
-## Reassemble 1
+## Reassembly 1
 
 - Mount metal front bracket
 - Mount cartridge slot trays
@@ -91,12 +97,15 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
 
-## Connect USB keyboard and test
+## Connect USB keyboard and turn power on
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
 
-## Reassemble 2
+## Reassembly 2
 
 - Mount front panel
 - Mount top cover
+
+#Finished!!!
+
 
