@@ -2,11 +2,27 @@
 
 I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F and HB-F700S
 
-This page gives instructions how to build it into the machine
-
-<img alt="" src="https://github.com/jeroentaverne/msxpico/blob/main/media/msxpico_1.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msxpico/blob/main/media/msxpico_9.jpg" height="150"/>
-
 **Firmware releases: https://github.com/jeroentaverne/msx_keyboard_interface/releases**
-
 **Discord server: https://discord.gg/6ysAvftJdC**
+
+This page gives instructions how to build the interface into the machine.
+
+#Remove cover
+
+- Remove 4 screws on the sides of the case
+- Gently pull the cover to the back and pull it up
+
+#Remove floppy drive
+
+- Pull out the 4 pin power and 34 pin data cable
+
+#Remove front panel
+
+Remove the screws as seen on the pictures below:
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/bottom.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screws1.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screws2.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screw1.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screw2.jpg" height="150"/>
+
