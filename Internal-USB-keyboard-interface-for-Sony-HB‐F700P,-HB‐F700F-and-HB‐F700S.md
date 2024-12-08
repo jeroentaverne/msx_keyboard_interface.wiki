@@ -54,4 +54,13 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_din.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/din_removed.jpg" height="150"/>
 
+## Mount USB connector
+
+- Mount the supplied USB connector using the supplied spacers, screws and nuts
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/usb.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="150"/>
+
+
 
