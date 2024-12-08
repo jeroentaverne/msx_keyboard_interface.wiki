@@ -7,7 +7,7 @@ I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F an
 
 This page gives instructions how to build the interface into the machine.
 
-# Remove cover
+## Remove cover
 
 - Remove 4 screws on the sides of the case
 - Gently pull the cover to the back and pull it up
