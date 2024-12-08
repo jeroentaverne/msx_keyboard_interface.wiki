@@ -49,6 +49,12 @@ This page gives instructions how to build the internal interface into the machin
 
 - Pull the metal of the sides out a bit, so the front bracket can be removed
 
+## Optional: Solder reset supplied wire
+
+- This will make it possible to reset the MSX using CTRL+ALT+DEL
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/reset_wire.jpg" height="150"/>
+
 ## Remove DIN connector
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_din.jpg" height="150"/>
