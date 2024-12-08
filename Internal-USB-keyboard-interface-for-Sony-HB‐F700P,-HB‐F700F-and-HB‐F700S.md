@@ -97,7 +97,9 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
 
-## Connect USB keyboard and turn power on
+## Testing!
+
+- Connect USB keyboard and turn power on
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
 
