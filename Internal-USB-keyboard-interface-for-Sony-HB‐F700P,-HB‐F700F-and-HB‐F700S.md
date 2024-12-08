@@ -23,19 +23,32 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
 
+## Firsty quick test
+
+- Connect USB connector cable
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="150"/>
+
+- Mount interface in 13 pin white connector
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
+
+- Connect USB keyboard and test
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
+
 ## Remove front panel
 
 - Remove the screws as seen on the pictures below
+- Gently remove the front panel and give it a good clean with plenty of soap and water
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
 
-- Gently remove the front panel and give it a good clean with plenty of soap and water
-
 ## Remove cartridge trays
 
-- Remove 4 black screws from the cartridge trays
+- Remove 4 black screws from the cartridge trays and keep them apart from the other screws as they are longer!
 - Pull the plastic cartridge trays out and give them a good clean with plenty of soap and water
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
@@ -68,6 +81,21 @@ This page gives instructions how to build the internal interface into the machin
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="150"/>
 
+## Reassemble
+
+- Mount metal front bracket
+- Mount cartridge slot trays
+- Mount front panel
+
 ## Connect USB connector cable and optional reset cable to interface
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="150"/>
+
+## Mount interface in 13 pin white connector
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
+
+## Connect USB keyboard and test
+
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
