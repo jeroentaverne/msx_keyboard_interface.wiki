@@ -108,6 +108,6 @@ This page gives instructions how to build the internal interface into the machin
 - Mount front panel
 - Mount top cover
 
-#Finished!!!
+# Finished!!!
 
 
