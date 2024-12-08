@@ -20,9 +20,9 @@ This page gives instructions how to build the interface into the machine.
 
 Remove the screws as seen on the pictures below:
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/bottom.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screws1.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screws2.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screw1.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/media/screw2.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw1.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw2.jpg" height="150"/>
 
