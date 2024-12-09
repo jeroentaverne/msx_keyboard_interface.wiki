@@ -2,7 +2,7 @@
 
 I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F and HB-F700S
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg" height="300"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg" height="400"/>
 
 This page gives instructions how to build the internal interface into the machine.
 
