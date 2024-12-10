@@ -2,7 +2,7 @@
 
 I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F and HB-F700S
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg" height="400"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg"/>
 
 This page gives instructions how to mount the internal interface.
 
@@ -26,8 +26,8 @@ This page gives instructions how to mount the internal interface.
 
 ## Remove internal keyboard cable
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_cable.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="250"/>
 
 ## First quick test
 
@@ -35,54 +35,54 @@ This page gives instructions how to mount the internal interface.
 
 ## Remove LED cable
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/led_cable.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/led_cable.jpg" height="250"/>
 
 ## Remove front panel
 
 - Remove the screws as seen on the pictures below
 - Gently remove the front panel
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/bottom.jpg" height="250"/>
 
 ## Remove 2 cartridge trays
 
 - Remove 4 black screws from the 2 cartridge trays
 - Pull the plastic cartridge trays out
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="250"/>
 
 ## Remove metal front bracket
 
 - Remove the screws as seen on the pictures below:
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw1.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw2.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw1.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screw2.jpg" height="250"/>
 
 - Pull the metal of the sides out a bit, so the front bracket can be removed
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/frame_remove.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/frame_remove.jpg" height="250"/>
 
 ## Optional: Solder supplied reset wire
 
 - This will make it possible to reset the MSX using CTRL+ALT+DEL
 - Connect the wire to the wire as shown on the picture below
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/reset_wire.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/reset_wire.jpg" height="250"/>
 
 ## Remove DIN connector
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_din.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/din_removed.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/remove_din.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/din_removed.jpg" height="250"/>
 
 ## Mount USB connector
 
 - Mount the supplied USB connector using the supplied spacers and screws
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/usb.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/usb.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="250"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/front_usb.jpg" height="250"/>
 
 ## Reassembly 1
 
@@ -91,21 +91,21 @@ This page gives instructions how to mount the internal interface.
 
 ## Connect USB connector cable and optional reset cable to interface
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/connect_wires.jpg" height="250"/>
 
 ## Mount interface in 13 pin white connector
 
 The interface has a 13 pin black connector which needs to be inserted into the 13 pin white connector. Make sure to insert it the correct way as shown of the photo.
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/cable_removed.jpg" height="250"/>
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/mount_interface.jpg" height="250"/>
 
 ## Testing!
 
 - Connect USB keyboard and turn power on
 
-<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="150"/>
+<img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/complete.jpg" height="250"/>
 
 ## Reassembly 2
 
