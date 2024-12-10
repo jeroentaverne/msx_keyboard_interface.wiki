@@ -67,7 +67,7 @@ This page gives instructions how to mount the internal interface.
 ## Optional: Solder supplied reset wire
 
 - This will make it possible to reset the MSX using CTRL+ALT+DEL
-- Connect the wire to the wire as shown on the picture below
+- Connect the reset wire to the wire on the mainboard as shown on the picture below
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/reset_wire.jpg" height="250"/>
 
