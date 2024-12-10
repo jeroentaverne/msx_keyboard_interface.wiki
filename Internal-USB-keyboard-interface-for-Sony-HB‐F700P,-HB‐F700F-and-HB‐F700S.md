@@ -4,19 +4,19 @@ I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F an
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg" height="400"/>
 
-This page gives instructions how to build the internal interface into the machine.
+This page gives instructions how to mount the internal interface.
 
 ## Notes before disassembly
 
 - Remove all cables
 - Remember the position and length of the removed screws
 - Put leftover parts in a plastic bag inside the case, so the machine can be made original again if needed
+- Make your MSX look nicer by cleaning the removed parts with a bit of water, soap and magic eraser
 
 ## Remove cover
 
 - Remove 4 screws on the sides of the case
 - Gently pull the cover to the back and pull it up
-- Give it a good clean with soap and water
 
 ## Remove floppy drive
 
@@ -31,7 +31,7 @@ This page gives instructions how to build the internal interface into the machin
 
 ## First quick test
 
-- For a quick test jump to "Connect USB connector cable and optional reset cable to interface"
+- If you want to do a quick test without removing the front panel, jump to "Connect USB connector cable and optional reset cable to interface"
 
 ## Remove LED cable
 
@@ -40,7 +40,7 @@ This page gives instructions how to build the internal interface into the machin
 ## Remove front panel
 
 - Remove the screws as seen on the pictures below
-- Gently remove the front panel and give it a good clean with plenty of soap and water
+- Gently remove the front panel
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws1.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/screws2.jpg" height="150"/>
@@ -48,8 +48,8 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Remove 2 cartridge trays
 
-- Remove 4 black screws from the 2cartridge trays and keep them apart from the other screws as they are longer!
-- Pull the plastic cartridge trays out and give them a good clean with plenty of soap and water
+- Remove 4 black screws from the 2 cartridge trays
+- Pull the plastic cartridge trays out
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/trays.jpg" height="150"/>
 
@@ -64,9 +64,10 @@ This page gives instructions how to build the internal interface into the machin
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/frame_remove.jpg" height="150"/>
 
-## Optional: Solder reset supplied wire
+## Optional: Solder supplied reset wire
 
 - This will make it possible to reset the MSX using CTRL+ALT+DEL
+- Connect the wire to the wire as shown on the picture below
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/reset_wire.jpg" height="150"/>
 
@@ -77,7 +78,7 @@ This page gives instructions how to build the internal interface into the machin
 
 ## Mount USB connector
 
-- Mount the supplied USB connector using the supplied spacers, screws and nuts
+- Mount the supplied USB connector using the supplied spacers and screws
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/usb.jpg" height="150"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/back_usb.jpg" height="150"/>
