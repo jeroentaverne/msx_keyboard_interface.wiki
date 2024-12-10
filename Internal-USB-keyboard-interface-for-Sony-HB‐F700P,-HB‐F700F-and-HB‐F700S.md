@@ -4,13 +4,14 @@ I have created an internal USB keyboard interface for Sony HB-F700P, HB-F700F an
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/test_setup.jpg"/>
 
-This page gives instructions how to mount the internal interface.
+# This page gives instructions how to mount the internal interface.
 
 ## Notes before disassembly
 
 - Remove all cables
 - Remember the position and length of the removed screws
 - Put leftover parts in a plastic bag inside the case, so the machine can be made original again if needed
+- The currently unused connections on the interface are for future use (Z80 running at 7 MHz or faster, speed switch by key combination, will require Z80 swap) 
 - Make your MSX look nicer by cleaning the removed parts with a bit of water, soap and magic eraser
 
 ## Remove cover
