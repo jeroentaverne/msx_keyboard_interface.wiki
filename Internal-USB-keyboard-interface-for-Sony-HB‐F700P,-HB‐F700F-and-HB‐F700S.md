@@ -113,7 +113,7 @@ The interface has a 13 pin black connector which needs to be inserted into the 1
 - Mount front panel
 - Mount top cover
 
-# Finished if no turbo is required
+## Finished if no turbo is required
 
 # Turbo addition
 
@@ -122,9 +122,9 @@ The interface has a 13 pin black connector which needs to be inserted into the 1
 ## Modify VDP PCB
 
 - Remove VDP PCB
-- Replace wire by two pins (see photo)
+- Replace wire by two pins as shown on the photo
 - Solder 6 pins header on the bottom of CN303
-- Connect wires to the new pins
+- Connect wires to the new pins as shown on the photo
 
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/vdp_clock_pins.jpg" height="250"/>
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/vdp_wires.jpg" height="250"/>
