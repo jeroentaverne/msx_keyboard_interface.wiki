@@ -131,6 +131,8 @@ The interface has a 13 pin black connector which needs to be inserted into the 1
 
 ## Connect extra wires to the keyboard interface
 
+- Reset wire is not optional and required when turbo is used!
+
 <img alt="" src="https://github.com/jeroentaverne/msx_keyboard_interface/blob/main/photos/turbo_wires.jpg" height="250"/>
 
 Use CTRL+ALT+SCROLL LOCK to toggle turbo
